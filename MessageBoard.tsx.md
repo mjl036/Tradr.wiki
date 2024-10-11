@@ -1,0 +1,1 @@
+Message board takes the input from chatWindow and opens the chat window after providing the user id and the target id so that chatWindow can call a specific user and pull up their information.
