@@ -10,6 +10,9 @@ deletes the match from both users on the backend, updating the match screen on r
 ### Accept Trade
 Deletes the match from both users and prompts the user for a rating of the deal. Currently only one user can use rating due to both matches being removed from one input.
 
+### Report
+Prompts the user to enter a reason for reporting the trade/other user, then submits it to the database. Currently reports aren't handled.
+
 ### fetch card data
 Gets all the card data from the database using the userID and the matchID, looking in rightswipes to grab the card that was matched and then grabbing the card data.
 
