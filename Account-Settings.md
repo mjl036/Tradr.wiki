@@ -1,5 +1,5 @@
 # Account settings 
-This is the settings page to manage the user account and displays user information.
+This is the settings page, used to manage the user account and displays user information.
 
 ## Information
 The user is shown their current username, account rating, and their total number of completed trades. Currently, neither are indicative of actual account statistics.
